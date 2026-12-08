@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Bought Beautifully - Hours of Impact</title>
+
+    <!-- PQINA Flip CSS -->
+    <link rel="stylesheet"
+          href="https://unpkg.com/@pqina/flip/dist/flip.min.css">
+
+    <!-- Our stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Bought Beautifully</h1>
+
+        <p class="subtitle">
+            Where every purchase creates a life-changing opportunity!
+        </p>
+
+        <h2>Hours of Work Funded</h2>
+
+        <!-- PQINA Flip Counter -->
+        <div class="tick"
+             data-value="125840"
+             data-did-init="setupFlip">
+
+            <div data-repeat="true" aria-hidden="true">
+                <span data-view="flip"></span>
+            </div>
+
+        </div>
+
+        <p class="message">
+            Thank You
+        </p>
+
+        <!-- Testing button -->
+        <div class="buttons">
+            <button class="addHours" data-hours="1">+1 Hour</button>
+            <button class="addHours" data-hours="2">+2 Hours</button>
+            <button class="addHours" data-hours="10">+10 Hours</button>
+        </div>
+
+        <p id="status">Counter ready</p>
+
+    </div>
+
+    <!-- jQuery -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+    <!-- PQINA Flip JavaScript -->
+    <script src="https://unpkg.com/@pqina/flip/dist/flip.min.js"></script>
+
+    <!-- Our JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>
